@@ -19,7 +19,7 @@
       "currency": "EUR",
       "discount_percent": 44,
       "price_multiplier": 3,
-      "last_price_check": "2026-12-11T19:12:05.582Z",
+      "last_price_check": "2026-12-13T17:13:26.422Z",
       "price_history": [
         {
           "date": "2026-08-09",
@@ -305,6 +305,11 @@
           "date": "2026-12-11",
           "aliexpress_price": 7.22,
           "selling_price": 21.66
+        },
+        {
+          "date": "2026-12-13",
+          "aliexpress_price": 7.22,
+          "selling_price": 21.66
         }
       ],
       "rating": "5.0",
@@ -429,13 +434,13 @@
       "subtitle": "38cm Premium Anime Collectible",
       "description": "Premium 38cm Charizard G-Max Wildfire plush toy. Soft PP cotton filling, anime-accurate design. Perfect for Pokemon collectors and fans.",
       "aliexpress_url": "https://it.aliexpress.com/item/1005012741388137.html",
-      "aliexpress_price": 14.34,
-      "selling_price": 43.02,
-      "original_price": 77.44,
+      "aliexpress_price": 15.26,
+      "selling_price": 45.78,
+      "original_price": 82.4,
       "currency": "EUR",
       "discount_percent": 44,
       "price_multiplier": 3,
-      "last_price_check": "2026-12-11T19:12:13.134Z",
+      "last_price_check": "2026-12-13T17:13:33.259Z",
       "price_history": [
         {
           "date": "2026-08-09",
@@ -691,6 +696,11 @@
           "date": "2026-12-11",
           "aliexpress_price": 14.34,
           "selling_price": 43.02
+        },
+        {
+          "date": "2026-12-13",
+          "aliexpress_price": 15.26,
+          "selling_price": 45.78
         }
       ],
       "rating": "4.9",
@@ -817,13 +827,13 @@
       "subtitle": "Original Tomy Pocket Monsters",
       "description": "Original Tomy Pocket Monsters Dragonite Mega Evolution plush. Large size, soft stuffed design. Perfect for collectors and Pokemon fans.",
       "aliexpress_url": "https://it.aliexpress.com/item/1005012600087315.html",
-      "aliexpress_price": 46.54,
-      "selling_price": 139.62,
-      "original_price": 251.32,
+      "aliexpress_price": 40.08,
+      "selling_price": 120.24,
+      "original_price": 216.43,
       "currency": "EUR",
       "discount_percent": 44,
       "price_multiplier": 3,
-      "last_price_check": "2026-12-11T19:12:20.644Z",
+      "last_price_check": "2026-12-13T17:13:41.223Z",
       "price_history": [
         {
           "date": "2026-08-09",
@@ -1079,6 +1089,11 @@
           "date": "2026-12-11",
           "aliexpress_price": 46.54,
           "selling_price": 139.62
+        },
+        {
+          "date": "2026-12-13",
+          "aliexpress_price": 40.08,
+          "selling_price": 120.24
         }
       ],
       "rating": "4.7",
